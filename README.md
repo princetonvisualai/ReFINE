@@ -5,6 +5,13 @@ This repository contains the official implementation of **ReFINE**, introduced i
 > **Reinforced Fast Weights via Next Sequence Prediction**  
 > Hee Seung Hwang*, Xindi Wu*, Sanghyuk Chun, Olga Russakovsky, Zhiwei Deng  
 
+<p>
+  <a href="https://arxiv.org/abs/2602.16704"><img src="https://img.shields.io/badge/arXiv-2602.16704-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://willhshwang.github.io/refine_website/"><img src="https://img.shields.io/badge/Project-Website-e07a1f.svg" alt="Project Website"></a>
+</p>
+
+📄 **Paper:** https://arxiv.org/abs/2602.16704  
+🌐 **Website:** https://willhshwang.github.io/refine_website/
 
 
 
@@ -163,8 +170,8 @@ If you find this work helpful, please cite our paper:
 
 ```bibtex
 @article{hwang2026reinforced,
-  title={Reinforced Fast Weights with Next-Sequence Prediction},
-  author={Hwang, Hee Seung and Wu, Xindi and Chun, Sanghyuk and Russakovsky, Olga},
+  title={Reinforced Fast Weights via Next-Sequence Prediction},
+  author={Hwang, Hee Seung and Wu, Xindi and Chun, Sanghyuk and Russakovsky, Olga and Deng, Zhiwei},
   journal={arXiv preprint arXiv:2602.16704},
   year={2026}
 }
